@@ -1,0 +1,21 @@
+# local launcher state / cache
+config.json
+state.json
+cached_catalog.json
+cache/
+*.part
+
+# python / pyinstaller
+__pycache__/
+*.pyc
+*.spec
+build/
+dist/
+
+# mod binaries are distributed via GitHub Releases, not stored in git
+mods/**/*.pak
+mods/**/*.ucas
+mods/**/*.utoc
+
+# temporary release staging
+_release/

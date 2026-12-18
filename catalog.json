@@ -1,0 +1,203 @@
+{
+  "schema": 1,
+  "updated": "2026-12-18",
+  "game": {
+    "name": "Pukey Goddess Shot Trick",
+    "appid": "4150720",
+    "builds": {
+      "27263398": "1.0.1",
+      "27430232": "1.0.2"
+    }
+  },
+  "mods": [
+    {
+      "id": "baltika",
+      "name": "Балтика вместо бутылок",
+      "version": "1.0",
+      "author": "cherebuhh",
+      "category": "Текстуры",
+      "description": "Заменяет все бутылки алкоголя на банки «Балтики» по крепости: 0, 3, 7, 8 и 9.",
+      "details": "12 текстур 1500×1500: вода → Балтика 0, слабый алкоголь → 3, крепкий → 7, Astarquila → 8, Hellspirytus → 9.\n\nСтавится в Content\\Paks\\BaltikaCansMod, файлы игры не меняет.",
+      "builds": [
+        "27263398",
+        "27430232"
+      ],
+      "preview": "preview.png",
+      "files": [
+        {
+          "src": "BaltikaCansMod/BaltikaCans_P.pak",
+          "dst": "BaltikaCansMod/BaltikaCans_P.pak",
+          "size": 347,
+          "sha256": "75e7144577253917f6da7312ef5e585b12fb728226a22b0938323751a6b555cd",
+          "url": "https://github.com/cherebuhh/pgst-mod-workshop/releases/download/mods-v1/baltika__BaltikaCans_P.pak"
+        },
+        {
+          "src": "BaltikaCansMod/BaltikaCans_P.ucas",
+          "dst": "BaltikaCansMod/BaltikaCans_P.ucas",
+          "size": 27006916,
+          "sha256": "13e6e2a5d091f1c2c036c26c521061f6a4a20e80159ad1ab14d4fdedd28b7977",
+          "url": "https://github.com/cherebuhh/pgst-mod-workshop/releases/download/mods-v1/baltika__BaltikaCans_P.ucas"
+        },
+        {
+          "src": "BaltikaCansMod/BaltikaCans_P.utoc",
+          "dst": "BaltikaCansMod/BaltikaCans_P.utoc",
+          "size": 6661,
+          "sha256": "305fd22ac1ad89d1d76be133fe519a623f85b99fc59f220c092c4a3a172d61b5",
+          "url": "https://github.com/cherebuhh/pgst-mod-workshop/releases/download/mods-v1/baltika__BaltikaCans_P.utoc"
+        }
+      ],
+      "size": 27013924
+    },
+    {
+      "id": "ru_vo",
+      "name": "Русская озвучка",
+      "version": "1.0",
+      "author": "PukeyGoddessRuVO",
+      "category": "Озвучка",
+      "description": "Русская озвучка игры (PukeyGoddessRuVO_P).",
+      "details": "Русская озвучка персонажей (PukeyGoddessRuVO_P).\n\nКладётся в корень Content\\Paks. Совместимость с 1.0.2 проверена запуском игры.",
+      "builds": [
+        "27263398",
+        "27430232"
+      ],
+      "preview": "preview.png",
+      "files": [
+        {
+          "src": "PukeyGoddessRuVO_P.pak",
+          "dst": "PukeyGoddessRuVO_P.pak",
+          "size": 220458954,
+          "sha256": "3d8d9c83ba85bdcfb72509708be9e3db29c605fb25b1d86968f7380a265a8022",
+          "url": "https://github.com/cherebuhh/pgst-mod-workshop/releases/download/mods-v1/ru_vo__PukeyGoddessRuVO_P.pak"
+        },
+        {
+          "src": "PukeyGoddessRuVO_P.ucas",
+          "dst": "PukeyGoddessRuVO_P.ucas",
+          "size": 295596022,
+          "sha256": "d193cb3461f6895c80f6af94cc2d8ea6cdd1b923459c2715085d881862d5fd46",
+          "url": "https://github.com/cherebuhh/pgst-mod-workshop/releases/download/mods-v1/ru_vo__PukeyGoddessRuVO_P.ucas"
+        },
+        {
+          "src": "PukeyGoddessRuVO_P.utoc",
+          "dst": "PukeyGoddessRuVO_P.utoc",
+          "size": 123489,
+          "sha256": "e77af8a44ddca7f0dcf441eeb3d3a1aa5f8a9e0e56ff8176180cd372acf12f6b",
+          "url": "https://github.com/cherebuhh/pgst-mod-workshop/releases/download/mods-v1/ru_vo__PukeyGoddessRuVO_P.utoc"
+        }
+      ],
+      "size": 516178465
+    },
+    {
+      "id": "senko_model",
+      "name": "Моделька Сенко",
+      "version": "1.0",
+      "author": "Senko",
+      "category": "Текстуры",
+      "description": "Заменяет текстуры персонажа на Сенко (SenkoTextureMod, 322 текстуры).",
+      "details": "Текстурный мод Сенко (SenkoTextureMod, 322 текстуры).\n\nСтавится в Content\\Paks\\SenkoTextureMod. Сочетается с «Имена Сенко» и «Сцены Сенко».",
+      "builds": [
+        "27263398",
+        "27430232"
+      ],
+      "preview": "preview.png",
+      "files": [
+        {
+          "src": "SenkoTextureMod/SenkoFam_2_P.pak",
+          "dst": "SenkoTextureMod/SenkoFam_2_P.pak",
+          "size": 347,
+          "sha256": "75e7144577253917f6da7312ef5e585b12fb728226a22b0938323751a6b555cd",
+          "url": "https://github.com/cherebuhh/pgst-mod-workshop/releases/download/mods-v1/senko_model__SenkoFam_2_P.pak"
+        },
+        {
+          "src": "SenkoTextureMod/SenkoFam_2_P.ucas",
+          "dst": "SenkoTextureMod/SenkoFam_2_P.ucas",
+          "size": 305588627,
+          "sha256": "42bab090012d2d1318ba7bc16a8ea70955048c4d9eb781d8424ce8513959073f",
+          "url": "https://github.com/cherebuhh/pgst-mod-workshop/releases/download/mods-v1/senko_model__SenkoFam_2_P.ucas"
+        },
+        {
+          "src": "SenkoTextureMod/SenkoFam_2_P.utoc",
+          "dst": "SenkoTextureMod/SenkoFam_2_P.utoc",
+          "size": 92925,
+          "sha256": "2d8ce85ca9d26fb8f7e69b66ec2e3090628f262762b221a1bff13293ab76c56f",
+          "url": "https://github.com/cherebuhh/pgst-mod-workshop/releases/download/mods-v1/senko_model__SenkoFam_2_P.utoc"
+        }
+      ],
+      "size": 305681899
+    },
+    {
+      "id": "senko_names",
+      "name": "Имена Сенко",
+      "version": "1.0.1",
+      "author": "Senko / fix: cherebuhh",
+      "category": "Текст",
+      "description": "Переименовывает Femme / Femme Soule в Сенко в диалогах, предметах, правилах и титрах.",
+      "details": "Исправленная под 1.0.2 версия SenkoNameMod: только ассеты, не менявшиеся в патче, без устаревших скриптов и UI-текста.\n\nВ UI-подписях осталось оригинальное «Femme».",
+      "builds": [
+        "27430232"
+      ],
+      "preview": "preview.png",
+      "files": [
+        {
+          "src": "SenkoNameMod/SenkoNames_P.pak",
+          "dst": "SenkoNameMod/SenkoNames_P.pak",
+          "size": 347,
+          "sha256": "75e7144577253917f6da7312ef5e585b12fb728226a22b0938323751a6b555cd",
+          "url": "https://github.com/cherebuhh/pgst-mod-workshop/releases/download/mods-v1/senko_names__SenkoNames_P.pak"
+        },
+        {
+          "src": "SenkoNameMod/SenkoNames_P.ucas",
+          "dst": "SenkoNameMod/SenkoNames_P.ucas",
+          "size": 938096,
+          "sha256": "9a7121468b16b52b4699fd65fad5d195056202e9f73de13b72d3f2dc9e67677a",
+          "url": "https://github.com/cherebuhh/pgst-mod-workshop/releases/download/mods-v1/senko_names__SenkoNames_P.ucas"
+        },
+        {
+          "src": "SenkoNameMod/SenkoNames_P.utoc",
+          "dst": "SenkoNameMod/SenkoNames_P.utoc",
+          "size": 1708,
+          "sha256": "49a128d25a69e80000d25094d467a78f48728dc568b1192645de34b81e758296",
+          "url": "https://github.com/cherebuhh/pgst-mod-workshop/releases/download/mods-v1/senko_names__SenkoNames_P.utoc"
+        }
+      ],
+      "size": 940151
+    },
+    {
+      "id": "senko_scenes",
+      "name": "Сцены Сенко",
+      "version": "1.0",
+      "author": "Senko",
+      "category": "Видео",
+      "description": "Видео-вставки Сенко (SenkoSceneMod, ~633 МБ).",
+      "details": "Видео-вставки Сенко (SenkoSceneMod).\n\nСтавится в Content\\Paks\\SenkoSceneMod, скачивается из релиза (~633 МБ).",
+      "builds": [
+        "27263398",
+        "27430232"
+      ],
+      "preview": "preview.png",
+      "files": [
+        {
+          "src": "SenkoSceneMod/SenkoScenes_P.pak",
+          "dst": "SenkoSceneMod/SenkoScenes_P.pak",
+          "size": 663461747,
+          "sha256": "0f1fad051a442e553a19895f0bbaa29f20584e01d5e283d42bb4495ae8942042",
+          "url": "https://github.com/cherebuhh/pgst-mod-workshop/releases/download/mods-v1/senko_scenes__SenkoScenes_P.pak"
+        },
+        {
+          "src": "SenkoSceneMod/SenkoScenes_P.ucas",
+          "dst": "SenkoSceneMod/SenkoScenes_P.ucas",
+          "size": 64,
+          "sha256": "5dd30e9c35e11f46a9bf3e3f6a5363f0954dab3c0dcf92f2cdd41b61166ac04a",
+          "url": "https://github.com/cherebuhh/pgst-mod-workshop/releases/download/mods-v1/senko_scenes__SenkoScenes_P.ucas"
+        },
+        {
+          "src": "SenkoSceneMod/SenkoScenes_P.utoc",
+          "dst": "SenkoSceneMod/SenkoScenes_P.utoc",
+          "size": 202,
+          "sha256": "9d3d48570df03e5ae1ff0507f638fd4005a09c0286f1ea8ccf7f69aa89ff004f",
+          "url": "https://github.com/cherebuhh/pgst-mod-workshop/releases/download/mods-v1/senko_scenes__SenkoScenes_P.utoc"
+        }
+      ],
+      "size": 663462013
+    }
+  ]
+}
