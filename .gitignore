@@ -19,3 +19,6 @@ mods/**/*.utoc
 
 # temporary release staging
 _release/
+
+# local launcher binary (distributed via Releases)
+PGSTModWorkshop.exe

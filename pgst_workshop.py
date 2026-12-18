@@ -18,7 +18,7 @@ import tkinter as tk
 from tkinter import filedialog, messagebox, ttk
 
 APP_NAME = "PGST Mod Workshop"
-APP_VERSION = "0.1.0"
+APP_VERSION = "0.1.1"
 GAME_FOLDER = "PUKEY_GODDESS_SHOT_TRICK"
 GAME_EXE = "PUKEY_GODDESS_SHOT_TRICK.exe"
 SHIPPING_EXE = "PUKEY_GODDESS_SHOT_TRICK-Win64-Shipping.exe"
@@ -590,7 +590,30 @@ class WorkshopApp(tk.Tk):
         self._update_detail()
         self._update_action_bar()
         self._center_window()
+        self.after(60, self._apply_dark_titlebar)
         self.protocol("WM_DELETE_WINDOW", self._on_close)
+
+    def _apply_dark_titlebar(self):
+        """Make the native Windows title bar dark to match the app theme."""
+        if os.name != "nt":
+            return
+        try:
+            import ctypes
+
+            hwnd = ctypes.windll.user32.GetParent(self.winfo_id()) or self.winfo_id()
+            dwm = ctypes.windll.dwmapi
+            one = ctypes.c_int(1)
+            dwm.DwmSetWindowAttribute(hwnd, 20, ctypes.byref(one), ctypes.sizeof(one))
+            # Windows 11: caption / text / border colors (COLORREF = 0x00BBGGRR)
+            for attr, rgb in (
+                (35, 0x00191013),  # caption #131019
+                (36, 0x00F8EEF4),  # title text #f4eef8
+                (34, 0x0050313A),  # border #3a3150
+            ):
+                val = ctypes.c_uint(rgb)
+                dwm.DwmSetWindowAttribute(hwnd, attr, ctypes.byref(val), ctypes.sizeof(val))
+        except Exception:
+            pass
 
     # -- setup ---------------------------------------------------------------
     def _init_style(self):
